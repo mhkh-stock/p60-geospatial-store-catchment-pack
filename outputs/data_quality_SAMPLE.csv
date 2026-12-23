@@ -1,0 +1,23 @@
+rule,passed,sample
+stores: 18 rows,True,SAMPLE
+zones: 170 rows,True,SAMPLE
+store_id unique,True,SAMPLE
+zone_id unique,True,SAMPLE
+no missing store fields,True,SAMPLE
+no missing zone fields,True,SAMPLE
+store lat in Pakistan bounds 23-38,True,SAMPLE
+store lon in Pakistan bounds 60-78,True,SAMPLE
+zone lat in Pakistan bounds 23-38,True,SAMPLE
+zone lon in Pakistan bounds 60-78,True,SAMPLE
+no duplicate store coordinates,True,SAMPLE
+no duplicate zone coordinates,True,SAMPLE
+selling area positive,True,SAMPLE
+annual sales positive,True,SAMPLE
+opened_year 2010-2026,True,SAMPLE
+"territory in {South,Central,North,West}",True,SAMPLE
+population positive,True,SAMPLE
+income_index 40-200,True,SAMPLE
+SAMPLE postal codes are 5 digits,True,SAMPLE
+zone names labelled SAMPLE,True,SAMPLE
+every anchor city has >=6 zones,True,SAMPLE
+sales are whole PKR thousands,True,SAMPLE

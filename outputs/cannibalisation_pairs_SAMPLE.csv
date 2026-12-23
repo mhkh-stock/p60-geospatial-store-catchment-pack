@@ -1,0 +1,17 @@
+store_a,store_a_name,store_b,store_b_name,store_distance_km,shared_zones_both_p_gt_10pct,overlap_population,overlap_pct_of_smaller_catchment
+S06,Lahore Gulberg,S07,Lahore Liberty,1.61,21,495532.26,83.81
+S06,Lahore Gulberg,S08,Lahore DHA,7.6,12,268725.65,52.44
+S07,Lahore Liberty,S08,Lahore DHA,7.64,12,235285.19,45.92
+S02,Karachi Gulshan,S03,Karachi North Nazimabad,5.51,15,221224.76,73.12
+S10,Faisalabad D Ground,S11,Faisalabad Madina Town,5.85,14,219285.68,75.43
+S06,Lahore Gulberg,S09,Lahore Johar Town,8.31,10,202229.64,41.92
+S02,Karachi Gulshan,S04,Karachi Korangi,10.79,12,200468.75,33.09
+S14,Islamabad F-7,S15,Islamabad G-11,7.4,12,187697.99,57.26
+S01,Karachi Clifton,S02,Karachi Gulshan,13.27,13,183091.6,46.0
+S07,Lahore Liberty,S09,Lahore Johar Town,9.89,6,178204.05,36.94
+S08,Lahore DHA,S09,Lahore Johar Town,12.82,6,158181.53,32.79
+S01,Karachi Clifton,S03,Karachi North Nazimabad,14.07,10,157074.44,51.91
+S01,Karachi Clifton,S04,Karachi Korangi,10.25,8,152768.54,38.38
+S15,Islamabad G-11,S16,Rawalpindi Saddar,8.43,8,119647.16,64.88
+S03,Karachi North Nazimabad,S04,Karachi Korangi,15.23,6,119131.03,39.37
+S14,Islamabad F-7,S16,Rawalpindi Saddar,13.93,7,95577.06,51.83

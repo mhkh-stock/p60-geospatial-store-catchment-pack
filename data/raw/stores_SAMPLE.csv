@@ -1,0 +1,19 @@
+store_id,store_name,city,territory,lat,lon,selling_area_sqft,opened_year,annual_sales_pkr
+S01,Karachi Clifton,Karachi,South,24.8138,67.03,42000,2016,3338658000
+S02,Karachi Gulshan,Karachi,South,24.92,67.09,36000,2018,5968495000
+S03,Karachi North Nazimabad,Karachi,South,24.94,67.04,30000,2019,2409593000
+S04,Karachi Korangi,Karachi,South,24.83,67.13,26000,2021,5390651000
+S05,Hyderabad Latifabad,Hyderabad,South,25.38,68.37,24000,2020,3630288000
+S06,Lahore Gulberg,Lahore,Central,31.51,74.345,40000,2015,4102038000
+S07,Lahore Liberty,Lahore,Central,31.521,74.356,34000,2022,3535452000
+S08,Lahore DHA,Lahore,Central,31.47,74.41,38000,2017,4743552000
+S09,Lahore Johar Town,Lahore,Central,31.465,74.275,32000,2019,4270945000
+S10,Faisalabad D Ground,Faisalabad,Central,31.41,73.09,28000,2018,2131726000
+S11,Faisalabad Madina Town,Faisalabad,Central,31.45,73.13,22000,2023,1874348000
+S12,Gujranwala Satellite Town,Gujranwala,Central,32.17,74.19,24000,2020,2825621000
+S13,Multan Cantt,Multan,Central,30.19,71.46,30000,2017,4949118000
+S14,Islamabad F-7,Islamabad,North,33.72,73.055,34000,2016,2354782000
+S15,Islamabad G-11,Islamabad,North,33.665,73.01,28000,2021,3061756000
+S16,Rawalpindi Saddar,Rawalpindi,North,33.595,73.045,26000,2018,1538750000
+S17,Peshawar University Town,Peshawar,North,34.005,71.495,26000,2019,3179240000
+S18,Quetta Cantt,Quetta,West,30.195,67.015,20000,2020,2084563000

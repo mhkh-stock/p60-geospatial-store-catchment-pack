@@ -1,0 +1,8 @@
+# Pinned versions, verified on Python 3.12 with the build venv.
+# SQLite is stdlib. pandas/numpy = data generation + metrics,
+# openpyxl = workbook, matplotlib = charts, reportlab = PDF report.
+numpy==1.26.4
+pandas==2.2.3
+openpyxl==3.1.2
+matplotlib==3.6.3
+reportlab==5.0.1
